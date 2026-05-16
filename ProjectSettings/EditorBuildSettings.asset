@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: f3257e7f37c4c8e4ab1c1196980e0b6e
+  - enabled: 1
+    path: Assets/Scenes/Game.unity
+    guid: d678e741658f6a7479f0fdfda57097b8
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0
